@@ -1,0 +1,10 @@
+import type React from 'react';
+import styles from './Heading.module.css';
+
+type HeadingProps = {
+  children: React.ReactNode;
+};
+
+export function Heading({ children }: HeadingProps) {
+  return <h2 className={styles.heading}>{children}</h2>;
+}
